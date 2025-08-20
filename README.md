@@ -54,7 +54,7 @@ Predictive_Maintainance_Project/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Predictive_Maintainance_Project.git
+   git clone https://github.com/gridblue/Predictive_Maintainance_Project.git
    cd Predictive_Maintainance_Project
    ```
 
@@ -127,7 +127,6 @@ Predictive_Maintainance_Project/
 
 ## 🤝 Contributing
 
-1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
@@ -146,10 +145,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Project Maintainer**: [Your Name]
-- Email: [your.email@example.com]
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+**Project Maintainer**: gridblue
+- Email: tejussrao.work@gmail.com
+- GitHub: [@gridblue](https://github.com/gridblue)
 
 ## 🏷️ Tags
 
