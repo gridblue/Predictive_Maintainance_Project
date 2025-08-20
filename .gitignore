@@ -46,6 +46,9 @@ ENV/
 *.pkl
 *.pickle
 
+# Embedded git repositories (datasets)
+datasets/DualEMobilityData-datasets/
+
 # Model files
 *.joblib
 *.model
